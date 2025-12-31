@@ -1,0 +1,6 @@
+requests
+pandas
+dask
+dash
+plotly
+openpyxl
